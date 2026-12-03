@@ -1,0 +1,8 @@
+{
+  "version": "0.5.3",
+  "notes": "• Le son des notifications s'entend enfin : il suit la sortie que Windows ou Émilae Son donne à Prisme (le casque), au lieu de partir sur la boîte du stream.\n• Sortie du son au choix dans Réglages › Notifications.\n• Listes de micros et de sorties avec les mêmes noms que Windows et Émilae Son.",
+  "date": "2026-12-03T17:25:24Z",
+  "url": "https://raw.githubusercontent.com/yohgaz/prisme-versions/main/Prisme-0.5.3-installateur.exe",
+  "sha256": "bba96c99fe0d959ae540d64d02c5c036e8e7cc87b276a31e3f8a50a7dd65d573",
+  "taille": 62152835
+}
