@@ -1,0 +1,8 @@
+{
+  "version": "0.5.8",
+  "notes": "• Salons d'annonces : les lives Twitch et les vidéos YouTube d'une chaîne, annoncés automatiquement par un bot avec mention du salon.\n• Fiche d'annonce avec pastille « EN DIRECT », mise à jour quand le live se termine.\n• Le fil s'ouvre bien sur le dernier message, même quand les images arrivent après coup.",
+  "date": "2026-12-09T18:53:04Z",
+  "url": "https://raw.githubusercontent.com/yohgaz/prisme-versions/main/Prisme-0.5.8-installateur.exe",
+  "sha256": "02ddae87a1e6c16b81cbedd762060be357fe979dde85b6f89325c902c54405f9",
+  "taille": 62296107
+}
